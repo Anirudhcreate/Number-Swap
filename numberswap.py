@@ -1,0 +1,10 @@
+a=10
+b=20
+c=30
+a1=a+b+c
+b1=a1-(b+c)
+c1=a1-(b1+c)
+a2=a1-(b1+c1)
+print(a2)
+print(b1)
+print(c1)
